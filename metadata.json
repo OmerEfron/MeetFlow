@@ -1,0 +1,5 @@
+{
+  "name": "MeetFlow - Conference Room Booker",
+  "description": "An internal application for organizations to seamlessly manage conference room bookings and meetings. It features a real-time schedule view, an intuitive booking system, and a comprehensive admin panel for room and booking management.",
+  "requestFramePermissions": []
+}
